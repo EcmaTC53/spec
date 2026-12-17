@@ -824,7 +824,9 @@ See Annex A for the [formal algorithms](#alg-io-serial) of the `Serial` IO Class
 | `clearToSend` | Pin specifier for the clear to send pin. This property is optional.
 | `dataSetReady` | Pin specifier for the data set ready pin. This property is optional.
 | `port` | Port specifier for the serial connection. This property is optional.
-	
+
+The `port` property meaning is host-dependent. A microcontroller may use `port` to select an on-chip UART unit by number. A computer implementations may use `port` to indicate the serial driver name (e.g. `/dev/cu.usbmodem101`) as a string.
+
 > **NOTE**: The serial connection is eight data bits, no parity bit, and one stop bit (8N1). The property names `parity`, `stop`, and `data` are reserved to support other communication configurations in the future.
 
 #### Methods

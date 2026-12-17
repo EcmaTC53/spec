@@ -13,6 +13,7 @@
 - Add [Cryptographic Digest Class Pattern](#cryptographic-digest-class-pattern)
 - Add [Wi-Fi Access Point Network Interface](#network-interface-wifi-accesspoint) amd small supporting updates to other [network interfaces](##network-interface).
 - Add note about ephemeral ports to TCP Listener and HTTP Server. Add port property to HTTP Server
+- Add usage note to Serial `port` property
 
 > **WARNING**: This is a working draft. It is likely to change. Feedback is welcome.
 
